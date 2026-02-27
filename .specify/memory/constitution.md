@@ -1,50 +1,63 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- 
+SYNC IMPACT REPORT: Constitution v1.0.0 (2026-02-27)
+=====================================================
+
+CHANGE SUMMARY:
+- Version: Initial → 1.0.0 (MINOR: First ratification of constitution from template)
+- New Principles (5 total): 
+  1. Code Quality Standards
+  2. Test-Driven Development (NON-NEGOTIABLE)
+  3. User Experience Consistency
+  4. Performance Requirements
+  5. Observability & Monitoring
+- Added Sections: Development Workflow, Quality Gates
+- Governance: Established amendment procedures and compliance verification
+
+PRINCIPLE FOCUS AREAS:
+✓ Code quality: Principle I (standards, review, linting, SOLID)
+✓ User experience consistency: Principle III (accessible design, error messages, workflows)
+✓ Performance requirements: Principle IV (explicit targets, benchmarking, data-driven optimization)
+
+TEMPLATE COMPATIBILITY CHECK:
+✓ plan-template.md: "Constitution Check" section ready to use (no changes needed)
+✓ spec-template.md: Priority system aligns with quality principles (no changes needed)
+✓ tasks-template.md: Phase structure supports principle-based organization (no changes needed)
+✓ checklist-template.md: Generic format supports all principle checks (no changes needed)
+
+DEPENDENT DOCUMENTS: No updates required - all templates are principle-agnostic and support this constitution
+
+RATIFICATION: Adopted 2026-02-27 | Next Review: TBD
+-->
+
+# Mini-Project Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Code Quality Standards
+All code contributions must meet established quality standards before merging. Code quality is non-negotiable and includes adherence to style guides, complexity limits, and maintainability benchmarks. Every submission requires code review verification and must pass automated linting and formatting checks. Duplicated logic must be refactored; SOLID principles must guide architectural decisions.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Test-Driven Development (NON-NEGOTIABLE)
+TDD is mandatory for all new features and bug fixes. The development cycle is: tests written, reviewed and approved, tests fail (red), implementation developed, tests pass (green), refactoring applied. 100% code coverage is the target minimum for public APIs; integration tests required for cross-module communication. No feature is considered complete without passing tests.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. User Experience Consistency
+All user-facing interfaces—whether CLI, UI, or API—must provide consistent behavior, terminology, and visual treatment. Accessible design principles (WCAG 2.1 AA minimum) must be applied to all interfaces. Error messages must be clear, actionable, and consistent in tone. User workflows must be regularly validated through testing and feedback loops to ensure predictability and intuitiveness.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Performance Requirements
+Performance is a feature. All components must define and meet explicit performance targets: API endpoints targeting <200ms p95 latency, UI interactions <100ms perceived response time, memory usage within established budgets. Performance regressions must be caught via continuous benchmarking. Optimization decisions must be data-driven; premature optimization is avoided while measurable bottlenecks are immediately addressed.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Observability & Monitoring
+All systems must be observable. Structured logging, metrics collection, and distributed tracing are mandatory. Errors must be captured with sufficient context for diagnosis. Performance anomalies must be detectable through monitoring. Real-time visibility into system behavior enables rapid identification and resolution of issues.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Development Workflow
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+All PRs must verify compliance with the five core principles above. Code review checklists must explicitly verify code quality, test completeness, UX consistency, and performance impact. Complexity trade-offs must be justified in PR descriptions with reference to affected principles. Automated gates (linting, tests, type checking) must pass before human review.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Quality Gates
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+New features require: (1) passing tests covering happy path and edge cases, (2) positive code quality score with no regressions, (3) UX review confirming consistency with established patterns, (4) performance validation showing no degradation. Bugs require reproduction tests before being marked resolved. Breaking changes require explicit principle compliance documentation.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This Constitution supersedes all other practices and is the source of truth for development standards. All team members must understand and operate within these principles. Amendments require: documented rationale, affected stakeholder discussion, and a versioned update to this file with a migration plan for in-flight work. Constitution compliance is verified during code review; violations require remediation before merge.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-02-27 | **Last Amended**: 2026-02-27
