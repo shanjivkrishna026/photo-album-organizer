@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Photo Album Organizer</title>
+    <link rel="stylesheet" href="/src/styles/main.css" />
+    <link rel="stylesheet" href="/src/styles/layout.css" />
+    <link rel="stylesheet" href="/src/styles/tiles.css" />
+    <link rel="stylesheet" href="/src/styles/lightbox.css" />
+    <link rel="stylesheet" href="/src/styles/import-modal.css" />
+</head>
+<body>
+    <div id="app">
+        <header class="app-header">
+            <h1>Photo Album Organizer</h1>
+            <div class="header-controls">
+                <button id="import-btn" class="btn btn-primary">Import Photos</button>
+            </div>
+        </header>
+        
+        <main class="app-main">
+            <div id="content" class="content-area">
+                <!-- Dynamically populated by JS -->
+            </div>
+        </main>
+        
+        <footer class="app-footer">
+            <p>&copy; 2026 Photo Album Organizer</p>
+        </footer>
+    </div>
+
+    <!-- Import modal -->
+    <div id="import-modal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Import Photos</h2>
+            <div id="import-area" class="import-area">
+                <p>Drag photos here or click to select</p>
+                <input type="file" id="file-input" multiple accept="image/*" style="display: none;" />
+            </div>
+            <div id="import-progress" style="display: none;">
+                <p>Importing... <span id="import-progress-count">0</span>/<span id="import-progress-total">0</span></p>
+                <progress id="import-progress-bar" max="100" value="0"></progress>
+            </div>
+            <div id="import-results" style="display: none;">
+                <h3>Import Results</h3>
+                <div id="import-results-list"></div>
+            </div>
+            <button id="import-close-btn" class="btn btn-primary" style="display: none;">Done</button>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" style="display: none;">
+        <span class="lightbox-close">&times;</span>
+        <div class="lightbox-content">
+            <img id="lightbox-image" src="" alt="" />
+            <div class="lightbox-info">
+                <p id="lightbox-filename"></p>
+                <p id="lightbox-date"></p>
+                <button id="lightbox-download" class="btn btn-secondary">Download</button>
+                <button id="lightbox-delete" class="btn btn-danger">Delete</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>

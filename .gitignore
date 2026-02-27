@@ -1,0 +1,51 @@
+# Backend
+backend/.venv/
+backend/__pycache__/
+backend/*.db
+backend/.env
+backend/.env.local
+backend/*.pyc
+backend/.pytest_cache/
+backend/.coverage
+backend/htmlcov/
+backend/.mypy_cache/
+backend/.ruff_cache/
+backend/dist/
+backend/build/
+backend/src/**/__pycache__/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.DS_Store
+frontend/**/*.log
+frontend/coverage/
+frontend/.vitest/
+
+# Data
+data/
+*.db
+*.db-journal
+/images/
+/thumbnails/
+/previews/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Project
+.specify/
+*.spec
+.git/
+.github/
