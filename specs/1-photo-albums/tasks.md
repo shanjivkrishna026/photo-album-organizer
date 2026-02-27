@@ -24,15 +24,15 @@
 
 **Purpose**: Create project structure and configure build/test tools
 
-- [ ] T001 Create backend project structure per plan.md in `backend/src/`, `backend/tests/`
-- [ ] T002 Create frontend project structure per plan.md in `frontend/src/`, `frontend/tests/`
-- [ ] T003 [P] Create `backend/requirements.txt` with FastAPI, SQLAlchemy, Pillow, piexif, python-multipart, pytest-asyncio
-- [ ] T004 [P] Create `backend/pytest.ini` with asyncio integration configuration
-- [ ] T005 [P] Create `frontend/package.json` with Vite, vitest, ESLint dependencies
-- [ ] T006 [P] Create `frontend/vite.config.js` with dev server on localhost:5173
-- [ ] T007 [P] Create `frontend/vitest.config.js` with test environment configuration
-- [ ] T008 Create `backend/src/config.py` with database URL, image storage path, CORS settings
-- [ ] T009 [P] Setup `.gitignore` for Python (`__pycache__`, `.venv`, `*.db`) and Node (`node_modules/`, `dist/`)
+- [X] T001 Create backend project structure per plan.md in `backend/src/`, `backend/tests/`
+- [X] T002 Create frontend project structure per plan.md in `frontend/src/`, `frontend/tests/`
+- [X] T003 [P] Create `backend/requirements.txt` with FastAPI, SQLAlchemy, Pillow, piexif, python-multipart, pytest-asyncio
+- [X] T004 [P] Create `backend/pytest.ini` with asyncio integration configuration
+- [X] T005 [P] Create `frontend/package.json` with Vite, vitest, ESLint dependencies
+- [X] T006 [P] Create `frontend/vite.config.js` with dev server on localhost:5173
+- [X] T007 [P] Create `frontend/vitest.config.js` with test environment configuration
+- [X] T008 Create `backend/src/config.py` with database URL, image storage path, CORS settings
+- [X] T009 [P] Setup `.gitignore` for Python (`__pycache__`, `.venv`, `*.db`) and Node (`node_modules/`, `dist/`)
 
 ---
 
@@ -44,27 +44,27 @@
 
 ### Backend Infrastructure
 
-- [ ] T010 [P] Implement database initialization in `backend/src/main.py` (SQLite connection, SQLAlchemy setup, auto-migrations)
-- [ ] T011 [P] Create `backend/src/models/date_group.py` with DateGroup ORM model (id, year, month, display_order) per data-model.md
-- [ ] T012 [P] Create `backend/src/models/album.py` with Album ORM model (id, date_group_id, name, display_order, photo_count, thumbnail_path) per data-model.md
-- [ ] T013 [P] Create `backend/src/models/photo.py` with Photo ORM model (id, album_id, filename, file_path, date_taken, date_imported, file_size, thumbnail_path, display_order) per data-model.md
-- [ ] T014 Create `backend/src/models/__init__.py` to export all models
-- [ ] T015 [P] Create Pydantic schemas in `backend/src/schemas/album.py` (AlbumResponse, AlbumReorderRequest)
-- [ ] T016 [P] Create Pydantic schemas in `backend/src/schemas/photo.py` (PhotoResponse, PhotoDetailResponse, ImportResultItem, ImportResponse)
-- [ ] T017 [P] Create Pydantic schemas in `backend/src/schemas/date_group.py` (DateGroupResponse)
-- [ ] T018 Create `backend/src/utils/logger.py` with structured logging setup (request IDs, error context)
-- [ ] T019 Create `backend/src/utils/errors.py` with custom error classes (AlbumNotFound, PhotoNotFound, InvalidOrder, etc.)
-- [ ] T020 [P] Create FastAPI app instance in `backend/src/main.py` with dependency injection, error handlers, CORS middleware
+- [X] T010 [P] Implement database initialization in `backend/src/main.py` (SQLite connection, SQLAlchemy setup, auto-migrations)
+- [X] T011 [P] Create `backend/src/models/date_group.py` with DateGroup ORM model (id, year, month, display_order) per data-model.md
+- [X] T012 [P] Create `backend/src/models/album.py` with Album ORM model (id, date_group_id, name, display_order, photo_count, thumbnail_path) per data-model.md
+- [X] T013 [P] Create `backend/src/models/photo.py` with Photo ORM model (id, album_id, filename, file_path, date_taken, date_imported, file_size, thumbnail_path, display_order) per data-model.md
+- [X] T014 Create `backend/src/models/__init__.py` to export all models
+- [X] T015 [P] Create Pydantic schemas in `backend/src/schemas/album.py` (AlbumResponse, AlbumReorderRequest)
+- [X] T016 [P] Create Pydantic schemas in `backend/src/schemas/photo.py` (PhotoResponse, PhotoDetailResponse, ImportResultItem, ImportResponse)
+- [X] T017 [P] Create Pydantic schemas in `backend/src/schemas/date_group.py` (DateGroupResponse)
+- [X] T018 Create `backend/src/utils/logger.py` with structured logging setup (request IDs, error context)
+- [X] T019 Create `backend/src/utils/errors.py` with custom error classes (AlbumNotFound, PhotoNotFound, InvalidOrder, etc.)
+- [X] T020 [P] Create FastAPI app instance in `backend/src/main.py` with dependency injection, error handlers, CORS middleware
 
 ### Frontend Infrastructure
 
-- [ ] T021 Create `frontend/src/index.html` with basic layout structure (header, main container, footer)
-- [ ] T022 Create `frontend/src/main.js` as application entry point with initialization
-- [ ] T023 [P] Create `frontend/src/styles/main.css` with global styles, color scheme, font setup
-- [ ] T024 [P] Create `frontend/src/styles/layout.css` with flexbox/grid utility classes
-- [ ] T025 Create `frontend/src/services/api-client.js` HTTP client for backend communication (baseURL=localhost:8000, error handling)
-- [ ] T026 Create `frontend/src/utils/error-handler.js` with error display utility (toast notifications or modal)
-- [ ] T027 Create `frontend/src/utils/logger.js` client-side logging with error reporting
+- [X] T021 Create `frontend/src/index.html` with basic layout structure (header, main container, footer)
+- [X] T022 Create `frontend/src/main.js` as application entry point with initialization
+- [X] T023 [P] Create `frontend/src/styles/main.css` with global styles, color scheme, font setup
+- [X] T024 [P] Create `frontend/src/styles/layout.css` with flexbox/grid utility classes
+- [X] T025 Create `frontend/src/services/api-client.js` HTTP client for backend communication (baseURL=localhost:8000, error handling)
+- [X] T026 Create `frontend/src/utils/error-handler.js` with error display utility (toast notifications or modal)
+- [X] T027 Create `frontend/src/utils/logger.js` client-side logging with error reporting
 
 **Checkpoint**: Database initialized, all models created, API infrastructure ready - Ready for Phase 3+ user story tasks
 
@@ -78,15 +78,15 @@
 
 ### Implementation for US4
 
-- [ ] T028 Create `backend/src/services/image_processor.py` with EXIF extraction and thumbnail generation (Pillow, piexif libraries) per research.md
-- [ ] T029 [P] Create `backend/src/services/date_group_service.py` with auto-creation logic (get_or_create_group_for_date in `backend/src/services/date_group_service.py`)
-- [ ] T030 [P] Create `backend/src/services/album_service.py` with album creation and lookup logic (get_or_create_album_for_date)
-- [ ] T031 Create `backend/src/services/photo_service.py` with photo record creation, file storage, and thumbnail linking (depends on T028, T029, T030)
-- [ ] T032 Create `backend/src/api/import.py` endpoint for POST /api/import with multipart form handling per import-api.md contract
-- [ ] T033 [P] Add error handling in `backend/src/api/import.py` for unsupported formats, file size limits (100MB), too many files (limit 100)
-- [ ] T034 Create `frontend/src/components/import-modal.js` file input component with drag-drop support for photo selection
-- [ ] T035 [P] Create `frontend/src/styles/import-modal.css` with modal styling, drag-drop visual feedback
-- [ ] T036 Create `frontend/src/services/import-client.js` service for multipart file upload to /api/import endpoint
+- [X] T028 Create `backend/src/services/image_processor.py` with EXIF extraction and thumbnail generation (Pillow, piexif libraries) per research.md
+- [X] T029 [P] Create `backend/src/services/date_group_service.py` with auto-creation logic (get_or_create_group_for_date in `backend/src/services/date_group_service.py`)
+- [X] T030 [P] Create `backend/src/services/album_service.py` with album creation and lookup logic (get_or_create_album_for_date)
+- [X] T031 Create `backend/src/services/photo_service.py` with photo record creation, file storage, and thumbnail linking (depends on T028, T029, T030)
+- [X] T032 Create `backend/src/api/import.py` endpoint for POST /api/import with multipart form handling per import-api.md contract
+- [X] T033 [P] Add error handling in `backend/src/api/import.py` for unsupported formats, file size limits (100MB), too many files (limit 100)
+- [X] T034 Create `frontend/src/components/import-modal.js` file input component with drag-drop support for photo selection
+- [X] T035 [P] Create `frontend/src/styles/import-modal.css` with modal styling, drag-drop visual feedback
+- [X] T036 Create `frontend/src/services/import-client.js` service for multipart file upload to /api/import endpoint
 - [ ] T037 Create test for import API in `backend/tests/integration/test_import_flow.py` (successful import, EXIF parsing, album creation)
 - [ ] T038 [P] Create unit tests for `backend/tests/unit/test_image_processor.py` (EXIF extraction, thumbnail generation, fallback chain)
 
@@ -102,21 +102,21 @@
 
 ### Implementation for US1
 
-- [ ] T039 [P] Create `backend/src/services/album_service.py` method get_all_albums_grouped_by_date() for GET /api/albums response (includes DateGroup + Albums with display_order)
-- [ ] T040 [P] Create `backend/src/services/photo_service.py` method get_photos_by_album() with pagination (limit, offset) for tile loading
-- [ ] T041 Create `backend/src/api/albums.py` endpoint for GET /api/albums per album-api.md contract (returns grouped structure with meta)
-- [ ] T042 Create `backend/src/api/photos.py` endpoint for GET /api/albums/{album_id}/photos with pagination per photo-api.md contract
-- [ ] T043 [P] Create `backend/src/api/photos.py` endpoint for GET /api/photos/{photo_id} detail view (lightbox) with preview_path and download_path
-- [ ] T044 [P] Create `backend/src/api/photos.py` static file serving for /thumbnails/{photo_id}.jpg, /previews/{photo_id}_preview.jpg, /photos/{photo_id}.jpg per photo-api.md
+- [X] T039 [P] Create `backend/src/services/album_service.py` method get_all_albums_grouped_by_date() for GET /api/albums response (includes DateGroup + Albums with display_order)
+- [X] T040 [P] Create `backend/src/services/photo_service.py` method get_photos_by_album() with pagination (limit, offset) for tile loading
+- [X] T041 Create `backend/src/api/albums.py` endpoint for GET /api/albums per album-api.md contract (returns grouped structure with meta)
+- [X] T042 Create `backend/src/api/photos.py` endpoint for GET /api/albums/{album_id}/photos with pagination per photo-api.md contract
+- [X] T043 [P] Create `backend/src/api/photos.py` endpoint for GET /api/photos/{photo_id} detail view (lightbox) with preview_path and download_path
+- [X] T044 [P] Create `backend/src/api/photos.py` static file serving for /thumbnails/{photo_id}.jpg, /previews/{photo_id}_preview.jpg, /photos/{photo_id}.jpg per photo-api.md
 - [ ] T045 Create tests for GET /api/albums in `backend/tests/integration/test_album_listing.py` (grouping, ordering, metadata)
 - [ ] T046 [P] Create tests for GET /api/albums/{id}/photos pagination in `backend/tests/integration/test_photo_listing.py` (limit/offset validation)
-- [ ] T047 Create `frontend/src/components/album-list.js` main view component that fetches and displays DateGroups with albums
-- [ ] T048 [P] Create `frontend/src/components/album-tile.js` individual album card showing name, photo_count, thumbnail
-- [ ] T049 [P] Create `frontend/src/styles/tiles.css` responsive grid layout (320px-2560px from spec SC-007)
-- [ ] T050 Create `frontend/src/components/photo-grid.js` grid display for photos within album with lazy-loading and virtual scrolling
-- [ ] T051 Create `frontend/src/services/thumbnail-loader.js` lazy-load service for thumbnail pagination + virtual scroll support
-- [ ] T052 Create `frontend/src/components/lightbox.js` detail view when user clicks a photo tile
-- [ ] T053 Create `frontend/src/styles/lightbox.css` lightbox styling and image display
+- [X] T047 Create `frontend/src/components/album-list.js` main view component that fetches and displays DateGroups with albums
+- [X] T048 [P] Create `frontend/src/components/album-tile.js` individual album card showing name, photo_count, thumbnail
+- [X] T049 [P] Create `frontend/src/styles/tiles.css` responsive grid layout (320px-2560px from spec SC-007)
+- [X] T050 Create `frontend/src/components/photo-grid.js` grid display for photos within album with lazy-loading and virtual scrolling
+- [X] T051 Create `frontend/src/services/thumbnail-loader.js` lazy-load service for thumbnail pagination + virtual scroll support
+- [X] T052 Create `frontend/src/components/lightbox.js` detail view when user clicks a photo tile
+- [X] T053 Create `frontend/src/styles/lightbox.css` lightbox styling and image display
 - [ ] T054 Create integration test in `frontend/tests/integration/test_album_flow.js` (fetch albums, open album, load photos)
 - [ ] T055 [P] Create unit tests in `frontend/tests/unit/test_photo-grid.js` (render tiles, handle pagination)
 

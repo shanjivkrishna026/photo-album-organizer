@@ -15,12 +15,17 @@ IMAGES_DIR.mkdir(parents=True, exist_ok=True)
 THUMBNAILS_DIR.mkdir(parents=True, exist_ok=True)
 PREVIEWS_DIR.mkdir(parents=True, exist_ok=True)
 
+# Prepare database URL - use forward slashes for SQLite path
+db_path = DATA_DIR / 'photo_albums.db'
+# Convert to string and normalize path for SQLite
+db_path_str = str(db_path).replace("\\", "/")
+
 
 class Settings(BaseSettings):
     """Application settings from environment variables"""
     
     # Database
-    DATABASE_URL: str = f"sqlite:///{DATA_DIR / 'photo_albums.db'}"
+    DATABASE_URL: str = f"sqlite+aiosqlite:///{db_path_str}"
     
     # Paths
     IMAGES_DIR: str = str(IMAGES_DIR)

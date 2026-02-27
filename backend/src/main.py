@@ -1,11 +1,15 @@
 """Main application module"""
 import os
+import sys
 from contextlib import asynccontextmanager
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy import create_engine, event
 from sqlalchemy.ext.asyncio import create_async_engine, AsyncSession, async_sessionmaker
 from sqlalchemy.orm import sessionmaker
+
+# Add src to path for imports
+sys.path.insert(0, os.path.dirname(__file__))
 
 from config import settings
 from models import Base
@@ -17,7 +21,7 @@ import dependencies
 logger = get_logger(__name__)
 
 # Database setup
-DATABASE_URL = settings.DATABASE_URL.replace("sqlite://", "sqlite+aiosqlite:///")
+DATABASE_URL = settings.DATABASE_URL
 
 # Create async engine
 engine = create_async_engine(
